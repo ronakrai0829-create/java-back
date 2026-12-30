@@ -1,7 +1,7 @@
 package loveBabbar_dsa.Polymorphism;
 
 public class Calculator {
-
+//overloading using same add function with different attributes
     int add(int a, int b) {
         return a + b;
     }
